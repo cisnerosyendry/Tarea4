@@ -1,0 +1,67 @@
+/* ====== Sección Mejores Frutas ====== */
+.mejores-frutas {
+    padding: 80px 10%;
+    background-color: #f9f9f9;
+}
+
+.contenedor-frutas {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap; /* Para que sea responsivo */
+}
+
+/* Imagen */
+.imagen-frutas img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Texto */
+.texto-frutas {
+    flex: 1;
+    min-width: 280px;
+}
+
+.h1 {
+    font-size: 2.2rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+
+
+/* Botón personalizado */
+.boton-info {
+    display: inline-block;
+    background-color: #28a745;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .contenedor-frutas {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .texto-frutas ul {
+        text-align: left;
+        display: inline-block;
+    }
+}

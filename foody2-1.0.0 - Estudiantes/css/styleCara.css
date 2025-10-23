@@ -1,0 +1,54 @@
+/* ====== Sección Nos Caracteriza ====== */
+.nos-caracteriza {
+    padding: 80px 10%;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+
+/* Contenedor principal con Flexbox */
+.contenedor-caracteristicas {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    flex-wrap: wrap; /* Para que sea adaptable en pantallas pequeñas */
+}
+
+/* Cajas individuales */
+.caja-caracteristica {
+    background-color: #f9f9f9;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    flex: 1 1 300px; /* Se adaptan automáticamente al espacio disponible */
+    max-width: 350px;
+    padding: 30px 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.caja-caracteristica:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Imagen */
+.img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+}
+
+/* Título */
+.h4 {
+    font-size: 1.3rem;
+    color: #2d7a2d;
+    margin-bottom: 15px;
+}
+
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .contenedor-caracteristicas {
+        flex-direction: column;
+        align-items: center;
+    }
+}
